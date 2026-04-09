@@ -1,0 +1,81 @@
+/* Fundo e Fonte Geral */
+.root {
+    -fx-background-color: #f4f7f9;
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* Container Principal */
+.vbox {
+    -fx-padding: 25;
+    -fx-spacing: 15;
+}
+
+/* Labels */
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #34495e;
+    -fx-font-weight: bold;
+}
+
+/* Campos de Texto e ComboBox */
+.text-field, .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #dcdde1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 8;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 1.5;
+}
+
+/* Estilização dos Botões */
+.button {
+    -fx-cursor: hand;
+    -fx-padding: 8 20;
+    -fx-text-fill: black;
+    -fx-background-radius: 5;
+}
+
+/* Botão Adicionar (Verde/Azul Eletrônico) */
+.button:nth-child(1) { -fx-background-color: #2ecc71; }
+.button:nth-child(1):hover { -fx-background-color: #27ae60; }
+
+/* Botão Atualizar */
+.button:nth-child(2) { -fx-background-color: #3498db; }
+.button:nth-child(2):hover { -fx-background-color: #2980b9; }
+
+/* Botão Excluir (Vermelho Suave) */
+.button:nth-child(3) { -fx-background-color: #e74c3c; }
+.button:nth-child(3):hover { -fx-background-color: #c0392b; }
+
+/* Botão Limpar */
+.button:nth-child(4) { 
+    -fx-background-color: #95a5a6; 
+    -fx-text-fill: white;
+}
+
+/* Tabela (Moderna e Limpa) */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-border-color: #dcdde1;
+    -fx-border-radius: 5;
+}
+
+.table-view .column-header {
+    -fx-background-color: #34495e;
+    -fx-padding: 10;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #e1f0fa;
+    -fx-text-fill: #2980b9;
+}
